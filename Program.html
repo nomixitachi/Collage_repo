@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GTTI Gulberg - Programs</title>
+  
+  <style>
+    :root {
+            
+            --shadow: 0 4px 15px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+       color: var(--dark-text);
+    }
+.int{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+   }
+   
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background-color: #004080;
+      color: white;
+    }
+    header img{
+       width: 70px;
+      height: 70px;
+ border-radius: 50%;
+     }
+
+    header .logo {
+      font-size: 20px;
+      font-weight: bold;
+       margin-top: 20px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    nav a:hover {
+      background-color: rgba(255,255,255,0.1);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+     nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background-color: white;
+      transition: var(--transition);
+      transform: translateX(-50%);
+    }
+
+    nav a:hover::after {
+      width: 80%;
+    }
+
+
+   
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 150px 20px 50px;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('./img1.jpg') no-repeat center center/cover;
+      color: white;
+      min-height: 100vh;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      background-color: #0056b3;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background-color: #003f7f;
+    }
+    .hero button a{
+        color: white;
+        text-decoration: none;
+    }
+
+     .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin: 25px 0 15px;
+      font-size: 1.5rem;
+      color: #222;
+    }
+
+   
+    .category {
+      background: linear-gradient(135deg, #004080, #0066cc);
+      border: none;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      color: white;
+      margin-bottom: 30px;
+    }
+
+    .category h3 {
+      color: white;
+      font-size: 1.3rem;
+      margin: 15px 0;
+      padding: 12px 0;
+      border-bottom: 2px solid rgba(255,255,255,0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .category h3:last-child {
+      border-bottom: none;
+    }
+
+    .category ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+   
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .card img {
+      width: 70px;
+      height: 70px;
+      background: #eee;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .card button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #004080;
+      color: white;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background-color: #00264d;
+    }
+
+   
+    .tour {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .tour img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #ddd;
+    }
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.contact, .follow-us {
+    width: 45%;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+  </style>
+
+</head>
+<body>
+
+ 
+  <header>
+   <div class="int">
+    <img src="tti.jpg" alt="logo">
+    <div class="logo">GTTI Gulberg Lahore</div>
+    
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="Program.html">Program</a>
+      <a href="special-program.html">Special-Program</a>
+      <a href="Addimssion.html">Addmission</a>
+      <a href="About.html">About</a>
+    </nav>
+  </header>
+
+
+  <div class="container">
+    <h1>Programs</h1>
+
+    <h2>Program Categories</h2>
+    <div class="category">
+      <h3>IT & Computer Courses &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; HVACR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Culinary Skills &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hospitality</h3>
+       <h3>Welding &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Draftsman Mechanical &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Elecrician &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; Cooking</h3>
+     
+    </div>
+
+    <h2>Course Cards</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img3.jpg" alt="Course Icon">
+        <h3>IT & Computer Courses</h3>
+        <p>Digital Innovation</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card">
+        <img src="hvacr.jpg" alt="Course Icon">
+        <h3>HVACR</h3>
+        <p>Hands-on Industrial Opportunities</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card">
+        <img src="cul.jpg" alt="Course Icon">
+        <h3>Culinary Skills</h3>
+        <p>Attractive meal serving </p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card">
+        <img src="hos.jpg" alt="Course Icon">
+        <h3>Hospitality</h3>
+        <p>Customer care support</p>
+        <button>Apply Now</button>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="wel.jpg" alt="Course Icon">
+        <h3>Welding</h3>
+        <p>Understanding metal designs</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card">
+        <img src="dra.jpg" alt="Course Icon">
+        <h3>Draftsman Mechanical</h3>
+        <p>Mechanical component layouts</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card">
+        <img src="ele.jpg" alt="Course Icon">
+        <h3>Elecrician</h3>
+        <p>Repairing electric motors</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card">
+        <img src="coo.jpg" alt="Course Icon">
+        <h3>Cooking</h3>
+        <p>Professional cooking ability</p>
+        <button>Apply Now</button>
+      </div>
+    </div>
+
+    <h2>Campus Tour</h2>
+    <div class="tour">
+      <img src="img1.jpg" alt="Campus Image">
+      <img src="img5.jpg" alt="Campus Image">
+      <img src="img3.jpg" alt="Campus Image">
+      <img src="img4.jpg" alt="Campus Image">
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="contact">
+        <h3>CONTACT</h3>
+        <p><svg xmlns="http://www.w3.org/2000/svg" width="26" height="16" fill="currentColor" class="bi bi-house-door-fill" viewBox="0 0 16 16">
+  <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5"/>
+</svg> 96-H Gulberg-2, Lahore, Pakistan</p>
+        <p><svg xmlns="http://www.w3.org/2000/svg" width="26" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+</svg> (042) 99268067</p>
+        <p><svg xmlns="http://www.w3.org/2000/svg" width="26" height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+  <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+</svg>Lahore, Punjab, Pakistan · Main Gulberg, Punjab, Pakistan </p>
+      </div>
+      <div class="follow-us">
+        <h3>FOLLOW US</h3>
+        <p><svg xmlns="http://www.w3.org/2000/svg" width="36" height="26" fill="currentColor" class="bi bi-link-45deg" viewBox="0 0 16 16">
+  <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z"/>
+  <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z"/>
+</svg> <a href="https://tevta.gop.pk">https://tevta.gop.pk</a></p>
+ <p><svg xmlns="http://www.w3.org/2000/svg" width="36" height="26" fill="currentColor" class="bi bi-link-45deg" viewBox="0 0 16 16">
+  <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z"/>
+  <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z"/>
+</svg> <a href="http://hazzainstitute.org/register/">http://hazzainstitute.org</a></p>
+        <p><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg> <a href="https://www.facebook.com/gttigulberg">Facebook</a></p>
+      </div>
+    </div>
+    <h1>&copy;2025 All Rights Reserved | GTTI</h1>
+  </footer>
+</body>
+</html>
